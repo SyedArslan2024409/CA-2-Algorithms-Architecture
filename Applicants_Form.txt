@@ -1,0 +1,47 @@
+First name,Last name,Gender,Email,Salary,Department,Position,Job title,Company
+Kate,Summer,Female,ksummer@MapleStore.com,20000.00,Electronics,senior,Supervisor,Maple Department Store
+Ken,Winter,Male,kwinter@MapleStore.com,15000.00,Electronics,middle,Team Lead,Maple Department Store
+James,Anderson,Male,janderson@MapleStore.com,80000.00,Menswear,,Department Manager,Maple Department Store
+Sarah,Johnson,Female,sjohnson@MapleStore.com,3500.50,Human Resources,,Supervisor,Maple Department Store
+John,Smith,Male,jsmith@MapleStore.com,48000.00,Finance,,Senior Manager,Maple Department Store
+Emily,Brown,Female,ebrown@MapleStore.com,2700.75,Cosmetics,middle,Team Lead,Maple Department Store
+Michael,Williams,Male,mwilliams@MapleStore.com,5500.30,Electronics,intern,Sales Associate,Maple Department Store
+Sophia,Taylor,Female,staylor@MapleStore.com,4400.20,Electronics,junior,Sales Associate,Maple Department Store
+David,Wilson,Male,dwilson@MapleStore.com,51000.00,Electronics,senior,Supervisor,Maple Department Store
+Olivia,Martinez,Female,omartinez@MapleStore.com,3200.45,Finance,contract,Sales Associate,Maple Department Store
+Ethan,Anderson,Male,eanderson@MapleStore.com,6200.00,Finance,senior,Supervisor,Maple Department Store
+Mia,Clark,Female,mclark@MapleStore.com,4800.35,Home and Garden,middle,Team Lead,Maple Department Store
+John,Anderson,Male,janderson@MapleStore.com,60000.00,Womenswear,,Department Manager,Maple Department Store
+Sam,Johnson,Female,sjohnson@MapleStore.com,3500.50,Human Resources,,Department Manager,Maple Department Store
+John,Brown,Male,jbrown@MapleStore.com,9000.00,Finance,,Department Manager,Maple Department Store
+Emma,Brown,Female,ebrown@MapleStore.com,2200.75,Cosmetics,junior,Sales Associate,Maple Department Store
+Max,Williams,Male,mwilliams@MapleStore.com,5200.30,Customer Service,intern,Sales Associate,Maple Department Store
+Sonya,Taylor,Female,staylor@MapleStore.com,4200.20,Customer Service,junior,Sales Associate,Maple Department Store
+Denis,Wilson,Male,dwilson@MapleStore.com,61000.00,Electronics,,Department Manager,Maple Department Store
+Olga,Martinez,Female,omartinez@MapleStore.com,3300.45,Finance,contract,Sales Associate,Maple Department Store
+Ed,Anderson,Male,eanderson@MapleStore.com,6200.00,Finance,senior,Supervisor,Maple Department Store
+Milla,Clark,Female,mclark@MapleStore.com,4900.35,Home and Garden,middle,Team Lead,Maple Department Store
+Sophia,Lopez,Female,slopez@MapleStore.com,2200.00,Footwear,junior,Sales Associate,Maple Department Store
+Benjamin,Hill,Male,bhill@MapleStore.com,27000.00,Customer Service,,Senior Manager,Maple Department Store
+Jessica,Lee,Female,jlee@MapleStore.com,70000.00,Electronics,,Senior Manager,Maple Department Store
+Daniel,Walker,Male,dfowler@MapleStore.com,5300.20,Home and Garden,intern,Sales Associate,Maple Department Store
+Eleanor,Harris,Female,eharris@MapleStore.com,3100.75,Cosmetics,contract,Sales Associate,Maple Department Store
+Chris,Evans,Male,cevans@MapleStore.com,2200.50,Customer Service,intern,Sales Associate,Maple Department Store
+Alex,Turner,Male,aturner@MapleStore.com,4800.40,Electronics,middle,Team Lead,Maple Department Store
+Nina,Holmes,Female,nholmes@MapleStore.com,3300.65,Finance,contract,Sales Associate,Maple Department Store
+Victor,Stewart,Male,vstewart@MapleStore.com,5500.80,Electronics,senior,Supervisor,Maple Department Store
+Lucy,Bennett,Female,lbennett@MapleStore.com,2700.45,Human Resources,junior,Sales Associate,Maple Department Store
+Oscar,Reed,Male,oreed@MapleStore.com,4400.35,Finance,contract,Sales Associate,Maple Department Store
+Lana,Parker,Female,lparker@MapleStore.com,6200.00,Cosmetics,senior,Supervisor,Maple Department Store
+Harry,Cooper,Male,hcooper@MapleStore.com,5100.90,Menswear,junior,Sales Associate,Maple Department Store
+Isla,Fisher,Female,ifisher@MapleStore.com,4100.60,Home and Garden,middle,Team Lead,Maple Department Store
+Leo,Wright,Male,lwright@MapleStore.com,8000.25,Electronics,senior,Supervisor,Maple Department Store
+Eva,Mitchell,Female,emitchell@MapleStore.com,2500.45,Customer Service,junior,Sales Associate,Maple Department Store
+Ryan,Carter,Male,rcarter@MapleStore.com,5200.80,Home and Garden,middle,Team Lead,Maple Department Store
+Holly,Brooks,Female,hbrooks@MapleStore.com,2800.35,Electronics,junior,Sales Associate,Maple Department Store
+Daniel,Gray,Male,dgray@MapleStore.com,3500.60,Womenswear,,Team Lead,Maple Department Store
+Layla,Jones,Female,ljones@MapleStore.com,1400.50,Finance,junior,Sales Associate,Maple Department Store
+Sebastian,Morgan,Male,smorgan@MapleStore.com,2900.40,Human Resources,contract,Sales Associate,Maple Department Store
+Elena,Scott,Female,escott@MapleStore.com,4600.30,Electronics,senior,Supervisor,Maple Department Store
+Finn,Walker,Male,fwalker@MapleStore.com,2200.45,Customer Service,intern,Sales Associate,Maple Department Store
+Amelia,King,Female,aking@MapleStore.com,5200.60,Cosmetics,middle,Team Lead,Maple Department Store
